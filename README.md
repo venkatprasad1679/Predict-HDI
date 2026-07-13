@@ -127,21 +127,13 @@ The system predicts:
 
 ## 📷 Screenshots
 
-### Home Page
+### 🏠 Home Page
 
-Add image:
+![Home Page](screenshots/home.png)
 
-```
-screenshots/home.png
-```
+### 📊 Prediction Result
 
-### Prediction Page
-
-Add image:
-
-```
-screenshots/predict.png
-```
+![Prediction Page](screenshots/predict.png)
 
 ---
 
