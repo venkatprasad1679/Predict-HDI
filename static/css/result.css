@@ -1,0 +1,45 @@
+ body{
+            margin:0;
+            font-family:Arial,Helvetica,sans-serif;
+            background:linear-gradient(135deg,#fee44f,#fe00b2);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .card{
+            width:450px;
+            background:#fff;
+            border-radius:20px;
+            padding:40px;
+            text-align:center;
+            box-shadow:0 0px 35px black
+            
+        }
+
+        .emoji{
+            font-size:60px;
+        }
+
+        .result{
+            font-size:28px;
+            color:green;
+            font-weight:bold;
+            margin:20px 0;
+        }
+
+        .btn{
+            display:inline-block;
+            text-decoration:none;
+            background: blue;
+            color:#fff;
+            padding:20px;
+            border-radius:30px;
+            font-size:18px;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            transform:scale(1.05);
+        }
